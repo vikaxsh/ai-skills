@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vikaxsh",
+  "description": "Personal collection of AI agent skills by vikaxsh.",
+  "owner": {
+    "name": "vikash choudhary",
+    "url": "https://github.com/vikaxsh"
+  },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "description": "vikaxsh's personal skills for Claude Code.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

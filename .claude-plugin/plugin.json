@@ -1,0 +1,12 @@
+{
+  "name": "ai-skills",
+  "version": "0.1.0",
+  "description": "vikaxsh's personal skills for Claude Code.",
+  "author": {
+    "name": "vikash choudhary",
+    "url": "https://github.com/vikaxsh"
+  },
+  "homepage": "https://github.com/vikaxsh/ai-skills",
+  "repository": "https://github.com/vikaxsh/ai-skills",
+  "license": "MIT"
+}
